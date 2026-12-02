@@ -1,0 +1,2 @@
+# Optional visualization; CLI and unit tests use Python's standard library only.
+streamlit>=1.37,<2

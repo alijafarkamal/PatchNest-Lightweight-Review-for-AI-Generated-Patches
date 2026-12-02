@@ -1,0 +1,225 @@
+{
+  "summary": {
+    "instances": 10,
+    "patches_produced": 4,
+    "blocked_for_review": 2,
+    "review_requested": 1,
+    "proceed_to_tests": 1,
+    "no_patch": 6,
+    "official_swebench_resolutions": "NOT EVALUATED"
+  },
+  "reports": [
+    {
+      "instance_id": "pallets__flask-5014",
+      "patch_present": true,
+      "files": [
+        "src/flask/blueprints.py"
+      ],
+      "lines_added": 4,
+      "lines_removed": 0,
+      "elapsed_seconds": 35.8,
+      "failed_edit_calls": 0,
+      "failed_search_calls": 0,
+      "findings": [],
+      "decision": "PROCEED_TO_TESTS"
+    },
+    {
+      "instance_id": "sympy__sympy-13372",
+      "patch_present": true,
+      "files": [
+        "sympy/core/evalf.py"
+      ],
+      "lines_added": 3,
+      "lines_removed": 0,
+      "elapsed_seconds": 210.6,
+      "failed_edit_calls": 5,
+      "failed_search_calls": 1,
+      "findings": [
+        {
+          "code": "REPEATED_EDIT_FAILURES",
+          "severity": "warning",
+          "evidence": "5 failed editing tool calls in the saved agent log."
+        }
+      ],
+      "decision": "REVIEW"
+    },
+    {
+      "instance_id": "pylint-dev__pylint-6903",
+      "patch_present": false,
+      "files": [],
+      "lines_added": 0,
+      "lines_removed": 0,
+      "elapsed_seconds": 172.0,
+      "failed_edit_calls": 12,
+      "failed_search_calls": 1,
+      "findings": [
+        {
+          "code": "NO_PATCH",
+          "severity": "notice",
+          "evidence": "No non-empty Git diff was produced."
+        },
+        {
+          "code": "REPEATED_EDIT_FAILURES",
+          "severity": "warning",
+          "evidence": "12 failed editing tool calls in the saved agent log."
+        }
+      ],
+      "decision": "NO_PATCH"
+    },
+    {
+      "instance_id": "django__django-14539",
+      "patch_present": false,
+      "files": [],
+      "lines_added": 0,
+      "lines_removed": 0,
+      "elapsed_seconds": 154.3,
+      "failed_edit_calls": 0,
+      "failed_search_calls": 1,
+      "findings": [
+        {
+          "code": "NO_PATCH",
+          "severity": "notice",
+          "evidence": "No non-empty Git diff was produced."
+        }
+      ],
+      "decision": "NO_PATCH"
+    },
+    {
+      "instance_id": "django__django-14765",
+      "patch_present": true,
+      "files": [
+        "django/db/migrations/state.py"
+      ],
+      "lines_added": 3,
+      "lines_removed": 823,
+      "elapsed_seconds": 117.1,
+      "failed_edit_calls": 4,
+      "failed_search_calls": 0,
+      "findings": [
+        {
+          "code": "DESTRUCTIVE_DELETION",
+          "severity": "block",
+          "evidence": "823 lines deleted versus 3 added."
+        },
+        {
+          "code": "REPEATED_EDIT_FAILURES",
+          "severity": "warning",
+          "evidence": "4 failed editing tool calls in the saved agent log."
+        }
+      ],
+      "decision": "BLOCK_FOR_REVIEW"
+    },
+    {
+      "instance_id": "sympy__sympy-15809",
+      "patch_present": true,
+      "files": [
+        "sympy/core/tests/test_args.py"
+      ],
+      "lines_added": 4,
+      "lines_removed": 4613,
+      "elapsed_seconds": 67.8,
+      "failed_edit_calls": 2,
+      "failed_search_calls": 0,
+      "findings": [
+        {
+          "code": "DESTRUCTIVE_DELETION",
+          "severity": "block",
+          "evidence": "4613 lines deleted versus 4 added."
+        },
+        {
+          "code": "VERY_LARGE_CHANGE",
+          "severity": "warning",
+          "evidence": "4617 total lines changed."
+        },
+        {
+          "code": "TESTS_ONLY",
+          "severity": "warning",
+          "evidence": "Only test files changed; may not address requested source fix."
+        }
+      ],
+      "decision": "BLOCK_FOR_REVIEW"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-6202",
+      "patch_present": false,
+      "files": [],
+      "lines_added": 0,
+      "lines_removed": 0,
+      "elapsed_seconds": 329.8,
+      "failed_edit_calls": 17,
+      "failed_search_calls": 3,
+      "findings": [
+        {
+          "code": "NO_PATCH",
+          "severity": "notice",
+          "evidence": "No non-empty Git diff was produced."
+        },
+        {
+          "code": "REPEATED_EDIT_FAILURES",
+          "severity": "warning",
+          "evidence": "17 failed editing tool calls in the saved agent log."
+        },
+        {
+          "code": "REPEATED_SEARCH_FAILURES",
+          "severity": "warning",
+          "evidence": "3 failed search/read tool calls in the saved agent log."
+        }
+      ],
+      "decision": "NO_PATCH"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-9230",
+      "patch_present": false,
+      "files": [],
+      "lines_added": 0,
+      "lines_removed": 0,
+      "elapsed_seconds": 137.7,
+      "failed_edit_calls": 1,
+      "failed_search_calls": 1,
+      "findings": [
+        {
+          "code": "NO_PATCH",
+          "severity": "notice",
+          "evidence": "No non-empty Git diff was produced."
+        }
+      ],
+      "decision": "NO_PATCH"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-25232",
+      "patch_present": false,
+      "files": [],
+      "lines_added": 0,
+      "lines_removed": 0,
+      "elapsed_seconds": 53.6,
+      "failed_edit_calls": 0,
+      "failed_search_calls": 0,
+      "findings": [
+        {
+          "code": "NO_PATCH",
+          "severity": "notice",
+          "evidence": "No non-empty Git diff was produced."
+        }
+      ],
+      "decision": "NO_PATCH"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-25311",
+      "patch_present": false,
+      "files": [],
+      "lines_added": 0,
+      "lines_removed": 0,
+      "elapsed_seconds": 66.9,
+      "failed_edit_calls": 1,
+      "failed_search_calls": 1,
+      "findings": [
+        {
+          "code": "NO_PATCH",
+          "severity": "notice",
+          "evidence": "No non-empty Git diff was produced."
+        }
+      ],
+      "decision": "NO_PATCH"
+    }
+  ]
+}
